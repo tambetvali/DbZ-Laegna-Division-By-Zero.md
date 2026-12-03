@@ -231,7 +231,7 @@ A contemporary systems reading can retain the structure without deciding the met
 - A part may carry information about the whole or participate in its organization.
 - A part is not thereby identical to the whole, and it need not contain every property of the whole.
 
-Let \(U\) denote a modelled whole and \(P_i\) one of its parts. In a simple set model, \(P_i\subseteq U\). A more informative systems model also specifies relations, boundaries, interactions, and emergent properties. This is a mathematical analogy for containment and organization. It does not prove that the universe is literally a mind, that every part is conscious, or that a metaphysical creator has been measured.
+Let $U$ denote a modelled whole and $P_i$ one of its parts. In a simple set model, $P_i\subseteq U$. A more informative systems model also specifies relations, boundaries, interactions, and emergent properties. This is a mathematical analogy for containment and organization. It does not prove that the universe is literally a mind, that every part is conscious, or that a metaphysical creator has been measured.
 
 The book itself calls the essential nature of The All unknowable. SpiReason can preserve that as a question rather than turn it into a physical result. A model may study observable relationships within a whole without claiming to have discovered the ultimate essence of the whole.
 
@@ -239,7 +239,7 @@ The book itself calls the essential nature of The All unknowable. SpiReason can 
 
 The correspondence principle invites comparison between levels. In a careful model, the question is not whether absolutely everything repeats at every scale. The useful question is whether a specified property or relation remains approximately invariant under a specified transformation.
 
-Let \(X_s\) represent a system described at scale \(s\), and let \(T_k\) map one scale description to another. If a property \(I\) is approximately preserved, then:
+Let $X_s$ represent a system described at scale $s$, and let $T_k$ map one scale description to another. If a property $I$ is approximately preserved, then:
 
 $$
 I(T_k(X_s)) \approx I(X_s)
@@ -279,13 +279,13 @@ The mapping does not settle whether a spiritual reality exists. It gives the rea
 
 Here “sphere” means a level, domain, or scope in a model. It does not automatically mean a separate heaven, a conscious being, or a spatial shell. The word “spirit” is retained when describing the book's own vocabulary; the mathematical model does not require every sphere to be a cognitive entity.
 
-A system may be described at a chosen scale \(s\). A family of scales can be represented as:
+A system may be described at a chosen scale $s$. A family of scales can be represented as:
 
 $$
 s_k=s_0b^k,\qquad k\in\mathbb{Z},\quad b>1
 $$
 
-Here \(s_0\) is a reference scale and \(b\) is a chosen scale ratio. In an octave-based model, the ratio and the meaning of “octave” must be defined for the particular Laegna domain. The ratio need not be the musical \(2:1\) if the relevant Laegna structure defines another interval.
+Here $s_0$ is a reference scale and $b$ is a chosen scale ratio. In an octave-based model, the ratio and the meaning of “octave” must be defined for the particular Laegna domain. The ratio need not be the musical $2:1$ if the relevant Laegna structure defines another interval.
 
 A scale transition may aggregate/coarse-grain a description when moving toward larger structures, or refine it when moving toward smaller details. A relation preserved across a transition is a specific correspondence. The model should state:
 
@@ -298,7 +298,7 @@ A scale transition may aggregate/coarse-grain a description when moving toward l
 
 ### Scoping down and scoping up
 
-The mathematical directions \(s\to0\) and \(s\to\infty\) can represent approaching the lower or upper boundary of a model's scale parameter. They do not prove that physical space contains arbitrarily small objects, that the universe is infinite, or that a particular spiritual realm exists.
+The mathematical directions $s\to0$ and $s\to\infty$ can represent approaching the lower or upper boundary of a model's scale parameter. They do not prove that physical space contains arbitrarily small objects, that the universe is infinite, or that a particular spiritual realm exists.
 
 The Laegna reading proposes an analogy between material scope narrowing toward zero and repeated limiting operations. This is a model-building proposal. A limit is meaningful only after the function or sequence, domain, and convergence rule are specified. Repeated limits may depend on their order; an undefined iteration is not made meaningful by repeating the word “limit.”
 
@@ -312,7 +312,7 @@ $$
 s_k=s_0\,4^k
 $$
 
-For normalized scale \(u=\log_4(s/s_0)\), inversion \(s/s_0\mapsto s_0/s\) sends \(u\mapsto-u\). This is an exact mathematical symmetry around the selected reference scale. It can model paired inner and outer scopes when the model defines them that way. It does not show that physical space has a privileged fourfold symmetry.
+For normalized scale $u=\log_4(s/s_0)$, inversion $s/s_0\mapsto s_0/s$ sends $u\mapsto-u$. This is an exact mathematical symmetry around the selected reference scale. It can model paired inner and outer scopes when the model defines them that way. It does not show that physical space has a privileged fourfold symmetry.
 
 ### Hologram and global-reference analogies
 
@@ -329,13 +329,13 @@ A Laegna “hologram” proposal needs its own definitions:
 
 The phrase “hologram” must not be used to imply that every part contains a complete copy of the whole. Nor should a generic analogy be conflated with the technical holographic principle in theoretical physics.
 
-A proposed material “head” or reference frequency can be represented by a global state \(H\), and by a frequency \(f_H\) only if the system has a measurable periodic process. A possible four-based hypothesis might be:
+A proposed material “head” or reference frequency can be represented by a global state $H$, and by a frequency $f_H$ only if the system has a measurable periodic process. A possible four-based hypothesis might be:
 
 $$
 f_k=f_H\,4^k
 $$
 
-This is a proposed relation, not an established law. If the quantity being scaled is length rather than frequency, the direction and relation change. For a wave travelling at fixed speed \(v\), \(v=f\lambda\), so frequency and wavelength are inversely related. The model must state which quantity scales and how it is measured.
+This is a proposed relation, not an established law. If the quantity being scaled is length rather than frequency, the direction and relation change. For a wave travelling at fixed speed $v$, $v=f\lambda$, so frequency and wavelength are inversely related. The model must state which quantity scales and how it is measured.
 
 ### Quantum and macro-scale “spheres”
 
@@ -393,7 +393,7 @@ A scientific causal claim needs explicit variables, time ordering, a causal stru
 
 The book's principle of Vibration is historically interesting. Modern physics also studies oscillations, waves, frequencies, and quantized states, but shared vocabulary does not make the systems identical.
 
-A frequency is the rate of a defined periodic process, measured in inverse time. A particle's de Broglie wavelength is related to its momentum by \(\lambda=h/p\). That relation connects a defined physical state to a wavelength; it does not mean that every abstract number is itself a particle or wavelength.
+A frequency is the rate of a defined periodic process, measured in inverse time. A particle's de Broglie wavelength is related to its momentum by $\lambda=h/p$. That relation connects a defined physical state to a wavelength; it does not mean that every abstract number is itself a particle or wavelength.
 
 Planck's work on energy quanta, Einstein's light-quantum work, and de Broglie's matter-wave proposal belong to the development of modern physics. They were established through mathematical theory and experimental investigation, not by a general statement that everything vibrates. A Laegna number-to-frequency proposal needs a mapping, units or dimensionless interpretation, a physical system, a measurement procedure, and a prediction that can be distinguished from conventional models.
 
@@ -522,7 +522,7 @@ The Kybalion discusses vibration and matter in occult-philosophical terms; it do
 
 ### Mass–energy equivalence
 
-Einstein's 1905 paper “Does the Inertia of a Body Depend Upon Its Energy-Content?” is a landmark in the development of mass–energy equivalence. In special relativity, \(E_0=mc^2\) gives the rest energy associated with rest mass. This is not evidence that the same physical law repeats across Laegna octaves without a definition of the quantities and their physical meanings.
+Einstein's 1905 paper “Does the Inertia of a Body Depend Upon Its Energy-Content?” is a landmark in the development of mass–energy equivalence. In special relativity, $E_0=mc^2$ gives the rest energy associated with rest mass. This is not evidence that the same physical law repeats across Laegna octaves without a definition of the quantities and their physical meanings.
 
 ### Optical holography
 
