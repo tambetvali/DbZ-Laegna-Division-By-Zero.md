@@ -1,0 +1,1 @@
+These are SpiReason Editions of Kybalion, and there might be alternative compositions by alternative AI's - currently, ChatGPT finished the work; GitHub CoPilot collected the materials and made md sources in parent folder; Claude Sonnet is researching the topic.
