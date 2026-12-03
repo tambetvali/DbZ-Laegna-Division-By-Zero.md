@@ -79,16 +79,52 @@ particle or wavelength.
 [The Kybalion, Chapter II](https://en.wikisource.org/wiki/The_Kybalion/Chapter_2)
 and [Chapter IX](https://en.wikisource.org/wiki/The_Kybalion/Chapter_9).
 
+## Mass–energy equivalence
+
+**What can be said:** Einstein's 1905 paper “Does the Inertia of a Body Depend
+Upon Its Energy-Content?” is a landmark in the development of mass–energy
+equivalence. In special relativity, $`E_0=mc^2`$ gives the rest energy
+associated with rest mass.
+
+**What cannot be concluded:** The paper's date does not, by itself, settle
+every priority question about earlier mathematical formulations, and the
+equation is not evidence that the same physical law repeats across Laegna
+octaves. Its appearance in a different model must preserve defined quantities,
+units, and physical meaning.
+
+**Sources:** Einstein's [1905 paper](https://doi.org/10.1002/andp.19053231314);
+[Spheres](../../Spheres.md) for the distinction between the physical relation
+and the proposed octave analogy.
+
+## Optical holography
+
+**What can be said:** Dennis Gabor received the 1971 Nobel Prize in Physics
+“for his invention and development of the holographic method.” The Nobel
+Foundation's [historical account](https://www.nobelprize.org/prizes/physics/1971/gabor/facts/)
+describes the method through interference and coherence of light. This is a
+specific optical technique for recording and reconstructing wavefront
+information.
+
+**What cannot be concluded:** This milestone does not establish that *The
+Kybalion* anticipated holography, that every part of a system contains the
+whole, or that a Laegna analogy is the technical holographic principle in
+theoretical physics. “First mention” of that broader principle is not claimed
+here.
+
+**Sources:** [Nobel Prize: Dennis Gabor, facts](https://www.nobelprize.org/prizes/physics/1971/gabor/facts/);
+[Spheres](../../Spheres.md) for the analogy boundary.
+
 ## Physical, mental, and spiritual “planes”
 
 **What can be said:** Chapter VIII (1908) explicitly organizes its account into
-physical, mental, and spiritual planes. Similar layered accounts appear in
-older philosophical and esoteric traditions, so the chapter is not treated here
-as the first occurrence of a threefold realm model.
+physical, mental, and spiritual planes. This connector does not establish
+whether this exact threefold formulation first appeared there or identify a
+specific earlier witness.
 
-**What cannot be concluded:** This note does not identify a single earliest
-source for such models. In particular, the text's planes are not evidence that
-the author's later Z/X/Y mapping identifies measurable physical dimensions.
+**What cannot be concluded:** The 1908 example does not establish priority for
+all layered-realm models. In particular, the text's planes are not evidence
+that the author's later Z/X/Y mapping identifies measurable physical
+dimensions.
 
 **Sources:** [The Kybalion, Chapter VIII](https://en.wikisource.org/wiki/The_Kybalion/Chapter_8);
 [the author's Kybalion note in the Laegna export](https://github.com/tambetvali/ObsidianLaegna31122025/blob/main/Laegna/Sources/Kybalion%201b475bfc115480f987a4d4f65b0fe15b.md).

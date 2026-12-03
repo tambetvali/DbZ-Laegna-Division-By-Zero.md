@@ -15,6 +15,8 @@ and proposes how a Laegna/SpiReason connection could be formalized and tested.
 For a human-facing map of the network, see [Kybalion - SpiReason Comments](./Kybalion%20-%20SpiReason%20Comments.md);
 for criticism of the book's actual explanatory claims, see
 [Kybalion - Commentary Critics](./Kybalion%20-%20Commentary%20Critics.md).
+For a compact register of model definitions, evidence levels, tests, and
+engineering limits, see the [connector claims register](./Connectors/claims-and-tests.md).
 
 ## Mark the layer before making a claim
 
@@ -76,9 +78,9 @@ proof.
 
 “Wave-particle duality” is not a license to call every number a wave and a
 particle. A quantum system has a specified state and measurable observables.
-For a particle with momentum `p`, de Broglie's relation is `λ = h/p`; it
-requires physical momentum and Planck's constant. The [CERN Standard Model
-overview](https://home.cern/science/physics/standard-model) describes the
+For a particle with momentum $`p`$, de Broglie's relation is
+$`\lambda=h/p`$; it requires physical momentum and Planck's constant. The
+[CERN Standard Model overview](https://home.cern/science/physics/standard-model) describes the
 experimentally tested framework of particles and interactions. It does not
 equate an abstract integer with a particle or imply that matter is a classical
 object vibrating in an ether.
@@ -165,7 +167,7 @@ specific traditions rather than presenting it as a universal definition.
 
 ### Limits, realms, and mathematical structure
 
-The limit `lim x → 0` has a precise mathematical meaning only after a function
+The limit $`\lim_{x\to0}`$ has a precise mathematical meaning only after a function
 or sequence, domain, and direction of approach are stated. Iterated limits
 can be defined, but their existence and order can matter. A metaphorical
 “realm scoping down” does not automatically define a function, and repeated

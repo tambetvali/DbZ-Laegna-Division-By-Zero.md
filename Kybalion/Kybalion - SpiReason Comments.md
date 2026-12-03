@@ -96,7 +96,7 @@ The same caution applies to the author's proposed link between material
 realms “scoping down” and repeatedly taking a limit toward zero, and between
 spiritual scope “scoping up” and integrating the mental maps of living
 perspectives. These are stimulating ways to organize intuitions. A limit
-`lim x → 0` is a defined mathematical operation on a function or sequence; it
+$`\lim_{x\to0}`$ is a defined mathematical operation on a function or sequence; it
 does not by itself establish that a physical or spiritual realm exists, nor
 does it prove that successive limits describe a hierarchy of worlds. The
 proposed model becomes testable only when its objects, operations, and
@@ -114,8 +114,8 @@ language and possible physical interpretation.
 This bridge is useful as a question, not a conclusion. In physics, a frequency
 belongs to a specified periodic process or signal, with a unit and a way to
 measure it. Quantum theory does not say that every abstract number is itself
-a particle or a wavelength. For a particle with momentum `p`, the de Broglie
-relation is `λ = h/p`; that connects a defined physical state to a wavelength,
+a particle or a wavelength. For a particle with momentum $`p`$, the de Broglie
+relation is $`\lambda=h/p`$; that connects a defined physical state to a wavelength,
 not an arbitrary integer to a particle. Planck's quantization of energy,
 Einstein's light-quantum work, and de Broglie's matter-wave proposal are
 important historical steps, but they were developed and tested through

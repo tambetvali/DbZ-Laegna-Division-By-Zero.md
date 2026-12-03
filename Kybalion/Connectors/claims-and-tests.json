@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "title": "Laegna/Kybalion claims and tests",
+  "purpose": "Separate book text, historical context, formal mathematical results, analogy, testable hypotheses, empirical evidence, and open metaphysical claims.",
+  "global_caveat": "Speculative physical interpretations in this register are not established science or validated engineering. A proof from mathematical assumptions does not establish those assumptions as a model of nature.",
+  "status_labels": [
+    "text",
+    "history",
+    "mathematical_identity",
+    "analogy",
+    "hypothesis",
+    "evidence",
+    "open_or_metaphysical",
+    "unvalidated_engineering_application"
+  ],
+  "claims": [
+    {
+      "id": "correspondence-across-scales",
+      "proposal": "A specified invariant recurs across selected scales.",
+      "status": ["text", "analogy", "hypothesis"],
+      "supported": "Scale maps and approximate invariants are legitimate modeling ideas; the book states a correspondence principle.",
+      "not_established": "A universal law that every property repeats across every scale, or that the book's phrase is a measured law.",
+      "next_step": "Name the system, scales, map, invariant, tolerance, measurements, and held-out test; report counterexamples."
+    },
+    {
+      "id": "fourfold-reciprocal-octaves",
+      "proposal": "Four-based logarithmic levels have reciprocal symmetry.",
+      "status": ["mathematical_identity"],
+      "supported": "For positive s and s0, u=log_4(s/s0) maps reciprocal normalized scales s/s0 and s0/s to u and -u.",
+      "not_established": "That physical space has a fourfold internal/external symmetry or that base four is physically privileged.",
+      "next_step": "Specify a physical quantity and reference scale, derive distinct measurable predictions, and compare with alternatives."
+    },
+    {
+      "id": "frequency-by-octave",
+      "proposal": "A measured frequency follows f_k=f_H*4^k over a defined range.",
+      "status": ["hypothesis"],
+      "supported": "This is mathematically definable when f_H is a positive reference frequency and k is an integer scope index.",
+      "not_established": "That it occurs in nature, holds across all octaves, or also describes length in the same direction.",
+      "next_step": "Define oscillator, signal, scale-index procedure, units, boundary conditions, uncertainty, and falsifiers; account for v=f*lambda at fixed wave speed."
+    },
+    {
+      "id": "hologram-as-local-global-encoding",
+      "proposal": "A local pattern can recover defined global information.",
+      "status": ["analogy", "hypothesis"],
+      "supported": "Optical holography is a specific method using interference/coherence to record and reconstruct wavefront information.",
+      "not_established": "That every part contains the whole, a proposed Laegna structure is a physical hologram, or that it is the technical holographic principle in physics.",
+      "next_step": "Define encoded information, local subset, reconstruction algorithm, error metric, noise model, and non-holographic baselines."
+    },
+    {
+      "id": "quantum-macro-spheres",
+      "proposal": "Nested scales form distinct field spheres with additional information.",
+      "status": ["analogy", "hypothesis"],
+      "supported": "Physics uses different models across scales; topology can describe formally defined structures.",
+      "not_established": "That the levels are separate physical dimensions or spheres, that new information appears at every transition, or that topology proves this interpretation.",
+      "next_step": "Define fields, observables, transitions, information measure, competing model, and repeatable discriminating observations."
+    },
+    {
+      "id": "limits-to-quantum-or-infinity",
+      "proposal": "Repeated limits reach physical realms or an infinite universe.",
+      "status": ["analogy", "hypothesis"],
+      "supported": "Limits and iterated limits are formal operations when domains, functions/sequences, and convergence are specified.",
+      "not_established": "That lim(s->0) reaches a quantum realm, lim(s->infinity) proves a physically infinite universe, or an undefined repeated operation has meaning.",
+      "next_step": "Specify objects and maps, prove existence and relevant order dependence, and connect them to observable quantities and predictions."
+    },
+    {
+      "id": "mass-energy-across-octaves",
+      "proposal": "E=mc^2 repeats as a law across every scale.",
+      "status": ["history", "analogy", "hypothesis"],
+      "supported": "E0=mc^2 gives rest energy in special relativity; E^2=(pc)^2+(mc^2)^2 is the energy-momentum relation.",
+      "not_established": "That this equation is a scale-repetition law or that reused symbols have the same physical meaning at each level.",
+      "next_step": "Define quantities at every level, preserve dimensions, derive a novel prediction, and test against established physics."
+    },
+    {
+      "id": "all-as-hologram-head-frequency",
+      "proposal": "The All has a material analogue as a global reference state and, where measurable, a frequency.",
+      "status": ["analogy", "hypothesis"],
+      "supported": "This can be posed as a Laegna analogy; a frequency requires a specified periodic physical process.",
+      "not_established": "That All is Mind is literally a frequency, brain, field, or detected hologram.",
+      "next_step": "Define the state, signal, measurement, encoding/reconstruction, and prediction distinguishing this from ordinary system models."
+    },
+    {
+      "id": "first-mention-is-priority",
+      "proposal": "An early located witness identifies an idea's origin.",
+      "status": ["history"],
+      "supported": "A dated text can establish that a wording/formulation existed by that date, subject to dating and source quality.",
+      "not_established": "That it is the invention, first oral use, proof, influence, or inspiration.",
+      "next_step": "Specify what is dated; search earlier witnesses, language variants, transmission history, and evidence of influence separately."
+    },
+    {
+      "id": "spaceflight-applicability",
+      "proposal": "A proposed relation can guide rockets or spacecraft.",
+      "status": ["unvalidated_engineering_application"],
+      "supported": "A mathematical model may be explored as a hypothesis.",
+      "not_established": "No material here is qualified for vehicle design, guidance, navigation, propulsion, or safety-critical decisions.",
+      "next_step": "Require reviewed derivation, instrumented tests, error budgets, independent replication, comparison with validated models, and formal engineering/safety review."
+    }
+  ],
+  "related_documents": {
+    "markdown": "claims-and-tests.md",
+    "topics": "topics.md",
+    "classic_first_mentions": "Classic/first-mentions.md",
+    "reader_guide": "../Kybalion - Reader Guide.md"
+  }
+}

@@ -103,9 +103,21 @@
     "All repository branches and applets were not manually reviewed.",
     "The connector is a sourced baseline, not an exhaustive bibliography."
   ],
+  "reader_and_claim_quality_review": {
+    "reader_guide": "../Kybalion - Reader Guide.md",
+    "claims_register": "claims-and-tests.md",
+    "summary": "Added audience-specific reading routes and glossary; separated textual, historical, mathematical, analogical, empirical, metaphysical, and engineering claims; added explicit limits on speculative physical interpretations.",
+    "historical_milestones_added": [
+      "Classic/first-mentions.json#mass-energy-equivalence",
+      "Classic/first-mentions.json#optical-holography"
+    ],
+    "licensing_note": "The local edition README distinguishes the underlying 1908 text from scans, transcriptions, and new editorial contributions, avoids a universal jurisdiction claim, and does not assert a repository-wide license because no root-level LICENSE file was present in the reviewed checkout."
+  },
   "continue_by_updating": [
     "topics.md",
     "topics.json",
+    "claims-and-tests.md",
+    "claims-and-tests.json",
     "Classic/first-mentions.md",
     "Classic/first-mentions.json"
   ]

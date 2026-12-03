@@ -16,7 +16,8 @@ below follow the book's contents list.
 | Cause and effect | Ch. II, p. 25; Ch. XII, “Causation,” p. 171 | The author connects causation with karma in goal-oriented reasoning, while using cause-and-effect language for causal reasoning. | Related ideas, not synonyms in every philosophical tradition. The book is not the first source for karma; see the qualified historical note in [Classic](./Classic/first-mentions.md#karma-and-causation). |
 | Gender | Chs. II, XIII, “Gender,” p. 183, and XIV, “Mental Gender,” p. 193 | The author compares the book's symbolic language with yin-yang and Taoist/I Ching material. | The text explicitly treats its principle as universal and symbolic. Do not conflate this historical metaphysical usage with biological sex or gender identity. |
 | Evolution, rhythm, and civilization | Chs. VI–VII and XI | The author reads upward development together with a wobbling/pendular pattern and relates it to civilization and individual life. | A reading across the book, not a named “civilization principle” proven to originate there. It is not necessarily the first mention of such a pattern. |
-| Limits and spiritual integration | No direct equivalence asserted by the book | The author proposes analogies between material realms narrowing toward repeated limits `lim → 0`, and spiritual scope integrating living perspectives into mental maps. | These are Laegna/SpiReason model proposals. The connector does not claim a mathematical proof, a measured mechanism, or evidence that “spiritual realms” are physical domains. |
+| Limits and spiritual integration | No direct equivalence asserted by the book | The author proposes analogies between material realms narrowing through repeated limits toward zero, and spiritual scope integrating living perspectives into mental maps. | These are Laegna/SpiReason model proposals. The connector does not claim a mathematical proof, a measured mechanism, or evidence that “spiritual realms” are physical domains. |
+| Holographic scoping and frequency | Chs. IV, VII, and VIII are interpretive context; no direct physical equation is asserted | The author proposes a material “All” analogy as a hologram-like global reference or head frequency, with multi-scope/octave or rank-order structure and possible quantum/macro-scale “spheres.” | These are hypotheses/analogies, not established physics or validated engineering. Define encoding, scale maps, measurable signals, and falsifiers; see the [claim register](./claims-and-tests.md). |
 
 ## Source map
 
@@ -41,4 +42,6 @@ below follow the book's contents list.
 ## Machine-readable companion
 
 See [topics.json](./topics.json) for stable topic IDs, chapter locations,
-interpretations, caveats, and selected references.
+interpretations, caveats, and selected references. See
+[claims-and-tests.md](./claims-and-tests.md) for a more explicit record of
+definitions, tests, and limits on physical interpretation.

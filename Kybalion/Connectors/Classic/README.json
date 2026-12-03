@@ -5,5 +5,6 @@
   "method": "Distinguish first known attestation from invention, discovery, proof, or influence; mark uncertain histories explicitly.",
   "entries_markdown": "first-mentions.md",
   "entries_json": "first-mentions.json",
-  "caveat": "This is an initial curated set, not a complete history of Hermetic, philosophical, or scientific ideas."
+  "caveat": "This is an initial curated set, not a complete history of Hermetic, philosophical, or scientific ideas. Historical priority does not establish physical truth or engineering validity.",
+  "claims_register": "../claims-and-tests.md"
 }

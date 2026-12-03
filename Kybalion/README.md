@@ -17,7 +17,9 @@ criticism.
 
 ---
 
-I have uploaded a public domain book, and Google AI was asked for suffient legal information as applying my ordinary CC40 to it is illegal:
+This directory includes a scan and searchable text of an old edition. The
+underlying book and any separate rights in a scan, transcription, or editorial
+material may have different status; the notes below distinguish them.
 
 # The Kybalion (1908)
 
@@ -25,31 +27,41 @@ I have uploaded a public domain book, and Google AI was asked for suffient legal
 * **Title:** *The Kybalion: A Study of the Hermetic Philosophy of Ancient Egypt and Greece*
 * **Author:** Three Initiates (attributed to William Walker Atkinson, 1862–1932)
 * **First Published:** 1908 (Yogi Publication Society)
-* **Source:** Public domain transcription via [Wikisource](https://en.wikisource.org/wiki/The_Kybalion) / [Project Gutenberg](https://gutenberg.org)
+* **Source:** [Wikisource transcription](https://en.wikisource.org/wiki/The_Kybalion) / [Project Gutenberg edition](https://gutenberg.org)
 
 ---
 
 ## Licensing & Copyright Notice
 
-### 1. Exclusion from Repository License (CC 4.0)
-**The repository-wide Creative Commons 4.0 license (CC BY 4.0 / CC BY-SA 4.0) does NOT apply to the text of *The Kybalion* contained in this directory.** 
+### 1. Keep the source and new contributions distinct
+The underlying 1908 text is distinct from newer commentary, metadata, and
+editorial organization in this directory. This README does not itself grant or
+relicense rights in either category.
 
-Because this work resides in the public domain, no person or entity holds exclusive copyright over the original text, and it cannot be re-licensed under Creative Commons terms.
+### 2. Public-domain context
+The 1908 U.S. publication is generally treated as public domain in the United
+States based on its publication date. Copyright rules and public-domain status
+can differ by jurisdiction, and the attribution to William Walker Atkinson is
+not the same as a fully documented authorship record. A scan, transcription,
+introduction, translation, or editorial apparatus may have separate rights or
+terms; verify the exact edition and jurisdiction before relying on a
+conclusion. This notice is informational, not legal advice.
 
-### 2. Public Domain Status
-* **United States:** In the public domain because it was published prior to January 1, 1931.
-* **International (Life + 70 / Life + 93 jurisdictions):** In the public domain, as the attributed author (William Walker Atkinson) died in 1932.
-* **Usage:** You are free to copy, modify, distribute, and perform the original 1908 text without permission or attribution requirements.
-
-### 3. Scope of Repository CC 4.0 License
-The repository's **Creative Commons 4.0** license applies **only** to original additions created by the repository author, such as:
-* Custom Markdown structuring, metadata, or directory organization.
-* Original commentary, annotations, code, or scripts interacting with this text.
+### 3. Repository and contribution licensing
+No root-level `LICENSE` file was present in this checkout when these notes were
+reviewed, so this README does not assert a repository-wide license. A Laegna
+Community Licence statement appears in
+[another repository document](../ChatGPT_FirstImpression.md), but that alone
+does not establish the license scope for every file here. Follow explicit
+notices for each contribution and confirm scope with the rights holder where
+unclear. Do not assume that a license for new material changes the status of
+the underlying book or third-party scans and transcriptions.
 
 ## Related commentary
 
+- [Reader's Guide](./Kybalion%20-%20Reader%20Guide.md) — a route through the materials, glossary, and claim-reading method.
 - [Kybalion - SpiReason Comments](./Kybalion%20-%20SpiReason%20Comments.md) — a long-form map of the Laegna/SpiReason connections and sources.
 - [Kybalion - Commentary Critics](./Kybalion%20-%20Commentary%20Critics.md) — criticism of the book's explanatory claims, separate from its quoted axioms.
 - [Kybalion - AI Commentaries](./Kybalion%20-%20AI%20Commentaries.md) — science context and a framework for evidence, antithesis, and testing.
 - [Spheres](./Spheres.md) — a scale-and-octave analogy that distinguishes the book's metaphysics from physical claims.
-- [Connectors](./Connectors/README.md) — Markdown/JSON topic data, first-mention notes, and research trail.
+- [Connectors](./Connectors/README.md) — topic data, claim tests, first-mention notes, and research trail.

@@ -10,6 +10,7 @@ Hermetic, philosophical, or scientific idea. Each entry names what can be said
 with confidence and what remains uncertain.
 
 - [First-mention records](./first-mentions.md) · [JSON](./first-mentions.json)
+- [Claims and test boundaries](../claims-and-tests.md) — for separating a historical milestone from physical validation.
 
 The 1908 book is a valuable historical text in its own right. Preserving and
 reading its language does not require treating every scientific statement or

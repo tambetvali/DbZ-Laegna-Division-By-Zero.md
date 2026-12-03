@@ -73,11 +73,42 @@
       ]
     },
     {
+      "id": "mass-energy-equivalence",
+      "subject": "Mass-energy equivalence",
+      "milestone": {
+        "year": 1905,
+        "author": "Albert Einstein",
+        "work": "Does the Inertia of a Body Depend Upon Its Energy-Content?"
+      },
+      "status": "A landmark in the development of mass-energy equivalence; not a claim that all priority questions are settled.",
+      "caveat": "The relation E0=mc^2 is not evidence that the same physical law repeats across Laegna octaves; any proposed reuse must define quantities, units, and physical meaning.",
+      "sources": [
+        "https://doi.org/10.1002/andp.19053231314",
+        "../../Spheres.md"
+      ]
+    },
+    {
+      "id": "optical-holography",
+      "subject": "Optical holography",
+      "milestones": [
+        {
+          "year": 1951,
+          "description": "The Nobel Foundation's biographical account says Dennis Gabor discovered a method for producing depth-like images; the prize was awarded in 1971 for his invention and development of the holographic method."
+        }
+      ],
+      "status": "A later optical method using interference and coherence to record/reconstruct wavefront information; included as a scientific milestone, not a first-ever claim.",
+      "caveat": "This does not show that The Kybalion anticipated holography, that every part contains the whole, or that a Laegna analogy is the theoretical-physics holographic principle.",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1971/gabor/facts/",
+        "../../Spheres.md"
+      ]
+    },
+    {
       "id": "three-planes",
       "subject": "Physical, mental, and spiritual planes",
       "kybalion_location": "Chapter VIII (1908)",
-      "earlier_witness": "Similar layered accounts occur in older philosophical and esoteric traditions.",
-      "status": "Not treated here as a first occurrence; no single earliest source is identified.",
+      "earlier_witness": "No specific earlier witness for this exact threefold formulation has been verified in this connector.",
+      "status": "A dated 1908 example; this record does not establish first occurrence.",
       "caveat": "These planes do not establish that the author's later Z/X/Y mapping names measurable physical dimensions.",
       "sources": [
         "https://en.wikisource.org/wiki/The_Kybalion/Chapter_8",

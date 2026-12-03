@@ -18,11 +18,15 @@
   "caveats": [
     "A first mention is not necessarily an invention, discovery, proof, or source of inspiration.",
     "Connections to limits, mental maps, frequency, and wave-particle behavior are comparisons or conjectures unless independently established.",
-    "The public-source inventory is curated and is not exhaustive; private Notion access was not available."
+    "The public-source inventory is curated and is not exhaustive; private Notion access was not available.",
+    "Speculative physical interpretations are not established science or validated engineering; mathematical results do not by themselves validate physical interpretation."
   ],
   "documents": {
     "topics_markdown": "topics.md",
     "topics_json": "topics.json",
+    "claims_markdown": "claims-and-tests.md",
+    "claims_json": "claims-and-tests.json",
+    "reader_guide": "../Kybalion - Reader Guide.md",
     "classic_directory": "Classic/"
   },
   "sources": [

@@ -81,7 +81,7 @@ newly indexed matches.
    those principles are physical laws or ancient in their exact published form.
 3. Keep the requested ordered mapping material ↔ Z, mental ↔ X, spiritual ↔ Y,
    but label it as the author's schema rather than standard notation.
-4. Treat the links from realms to repeated `lim → 0`, spiritual integration to
+4. Treat the links from realms to repeated limits toward zero, spiritual integration to
    mental maps, number/frequency to particle-wave behavior, and rhythm to
    civilization as proposals or analogies unless independently demonstrated.
 5. “First mention” should identify the specific thing being dated (wording,
@@ -98,3 +98,27 @@ was connected. Search indexing and live pages may change. The connector is
 therefore a sourced baseline and continuation guide, not a claim of exhaustive
 coverage. Extend `topics.md` and `topics.json` together, and extend
 `Classic/first-mentions.md` and its JSON together when adding evidence.
+
+## Reader-path and claim-quality review
+
+A later quality pass added a [Reader's Guide](../Kybalion%20-%20Reader%20Guide.md)
+because the original set had useful essays but no audience-specific entry path
+or concise glossary. It also added the [claims-and-tests register](./claims-and-tests.md)
+and JSON companion so that scale, hologram, frequency, limit, and engineering
+proposals have explicit evidence boundaries and possible next tests. The
+topic map now includes the holographic-scoping proposal as an author
+interpretation, not as a statement made by the 1908 book.
+
+The local edition's licensing note was also narrowed: publication date is a
+useful U.S. public-domain indicator for the underlying text, but jurisdiction,
+authorship attribution, and rights in a particular scan or editorial material
+must be considered separately. A repository-wide Creative Commons license
+could not be confirmed from a root-level `LICENSE` file in this checkout, so
+the README now avoids asserting one and instead directs readers to explicit
+notices and scope clarification. This is informational, not legal advice.
+
+These additions improve navigation and claim discipline; they do not fill the
+documented coverage gaps above. Historical priority remains selectively
+researched, external links and live sources can change, and proposed
+Laegna/SpiReason physical models remain unvalidated absent independent
+definitions, measurements, and replication.

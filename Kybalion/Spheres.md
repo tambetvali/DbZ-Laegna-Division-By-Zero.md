@@ -37,8 +37,9 @@ and [page metadata](./AiLysis/kybalionstudyofh00init_page_numbers.json) remain
 the local reference edition; compare the PDF for exact typography. The
 [Wikisource transcription](https://en.wikisource.org/wiki/The_Kybalion) is
 linked by chapter below. Original source text is kept separate from this
-document's new commentary and is not relicensed under the repository's
-Creative Commons notice.
+document's new commentary. See the [local edition notes](./README.md) for the
+documented copyright and licensing limits; no blanket license for every
+source or contribution is asserted here.
 
 ### Transcription note
 
@@ -72,31 +73,31 @@ asserting that the whole is a mind or that every part is conscious.
 
 ### Spheres as levels of description
 
-Let a system be represented at a chosen scale \(s\) by a state \(X_s\). A
+Let a system be represented at a chosen scale $`s`$ by a state $`X_s`$. A
 scale is a modelling choice: it might be a spatial length, time interval,
 energy range, organizational level, or resolution of description. A sphere
-is then a level \(S_k\) in an ordered family of descriptions, not necessarily
+is then a level $`S_k`$ in an ordered family of descriptions, not necessarily
 a separate place:
 
-\[
+$$
 s_k = s_0 b^k,\qquad k\in\mathbb{Z},\quad b>1.
-\]
+$$
 
-Here \(b\) is a chosen scale ratio. In an octave-based system, advancing one
+Here $`b`$ is a chosen scale ratio. In an octave-based system, advancing one
 octave multiplies the scale by a fixed ratio; the ratio and the meaning of
 “octave” must be defined for the particular Laegna domain. The base need not
-be the musical ratio \(2:1\) if the underlying Laegna structure defines a
+be the musical ratio $`2:1`$ if the underlying Laegna structure defines a
 different interval.
 
-Let \(T_k\) map a description at one scale to the next. Depending on the
-problem, \(T_k\) may represent aggregation/coarse-graining when moving to
+Let $`T_k`$ map a description at one scale to the next. Depending on the
+problem, $`T_k`$ may represent aggregation/coarse-graining when moving to
 larger structures, or refinement when moving to smaller details. If a
-measurable property or relation \(I\) is preserved under \(T_k\), that is a
+measurable property or relation $`I`$ is preserved under $`T_k`$, that is a
 specific correspondence:
 
-\[
+$$
 I(T_k(X_{s_k})) \approx I(X_{s_k})
-\]
+$$
 
 within a stated tolerance and domain. This is a testable form of “as above,
 so below.” It is not a rule that every property at one scale repeats at all
@@ -106,21 +107,21 @@ the phrase.
 
 ### Scoping down and up
 
-The model can examine smaller scales by considering \(s\to 0\), and broader
-scales by considering \(s\to\infty\). These limits mean “approach the
+The model can examine smaller scales by considering $`s\to 0`$, and broader
+scales by considering $`s\to\infty`$. These limits mean “approach the
 boundary of the model's scale parameter.” They do not prove that physical
 space contains arbitrarily small objects, that the universe is infinite, or
 that a limit exists.
 
 For example:
 
-- A mathematical limit \(\lim_{s\to 0}X_s\) is meaningful only after the
-  quantity \(X_s\), its domain, and the mode of convergence are specified.
+- A mathematical limit $`\lim_{s\to 0}X_s`$ is meaningful only after the
+  quantity $`X_s`$, its domain, and the mode of convergence are specified.
 - At smaller physical scales, a classical description may fail and a
   quantum model may be needed. That is not equivalent to saying that every
   repeated limit automatically reaches “the quantum sphere.”
 - At larger scales, aggregation can produce new statistical behaviour,
-  large-scale structure, or loss of fine detail. A limit \(s\to\infty\) is
+  large-scale structure, or loss of fine detail. A limit $`s\to\infty`$ is
   an asymptotic construction, not evidence that a physically infinite scale
   is realized.
 - Finite systems, bound structures, and subsystems have boundaries and
@@ -132,17 +133,17 @@ not, by themselves, identify spiritual planes or prove a cosmology.
 
 ### Bound structures and virtual coordinates
 
-If a model has a defined structure \(B\)—a bounded body, graph, process, or
+If a model has a defined structure $`B`$—a bounded body, graph, process, or
 subsystem—one can describe it through a state vector:
 
-\[
+$$
 q(B)=(q_1,q_2,\dots,q_n),
-\]
+$$
 
-where each \(q_i\) is a specified property, relation, or measured parameter.
+where each $`q_i`$ is a specified property, relation, or measured parameter.
 These are **virtual coordinates** in a description space. They need not be
-literal spatial axes. A complex coordinate \(z=x+iy\) can be useful when
-\(x\) and \(y\) encode two defined real quantities, such as a measured
+literal spatial axes. A complex coordinate $`z=x+iy`$ can be useful when
+$`x`$ and $`y`$ encode two defined real quantities, such as a measured
 in-phase and quadrature component. Its use does not turn the object into an
 imaginary physical dimension; it is a compact mathematical representation.
 
@@ -155,14 +156,16 @@ coordinate system with the thing being described.
 ### Recurring laws, holograms, and four-based octaves
 
 Some physical relations and patterns recur across systems, but recurrence
-must be stated precisely. For example, \(E_0=mc^2\) gives the rest energy
+must be stated precisely. For example, $`E_0=mc^2`$ gives the rest energy
 associated with rest mass in special relativity; it is not, by itself, a
 scale-invariance law saying that the same physical process repeats at every
 octave. For a free particle, the relativistic relation
-\[
+
+$$
 E^2=(pc)^2+(mc^2)^2
-\]
-reduces to \(E=mc^2\) in its rest frame. If a Laegna mapping reuses this
+$$
+
+reduces to $`E=mc^2`$ in its rest frame. If a Laegna mapping reuses this
 relation across levels, it should identify what each quantity represents,
 preserve dimensional consistency, and state what observation could test the
 mapping. Reappearance of a familiar equation is a useful connection to
@@ -192,13 +195,15 @@ universal law.
 
 If a Laegna octave is specifically defined as a multiplicative factor of
 four, then the family
-\[
+
+$$
 s_k=s_0\,4^k
-\]
+$$
+
 has an exact reciprocal symmetry in normalized scale. With
-\(u=\log_4(s/s_0)\), inversion \(s/s_0\mapsto s_0/s\) sends \(u\mapsto-u\),
-pairing \(4^k\) with \(4^{-k}\). This is a mathematical symmetry around the
-chosen reference scale \(s_0\). It can model paired inner and outer scopes
+$`u=\log_4(s/s_0)`$, inversion $`s/s_0\mapsto s_0/s`$ sends $`u\mapsto-u`$,
+pairing $`4^k`$ with $`4^{-k}`$. This is a mathematical symmetry around the
+chosen reference scale $`s_0`$. It can model paired inner and outer scopes
 if a system defines them by reciprocal coordinates; it does not establish
 that physical space itself has such an internal/external symmetry. The
 factor four, reference scale, and meaning of “external” must be specified
@@ -206,9 +211,9 @@ for the particular Laegna structure.
 
 ### “All in All” as a systems analogy
 
-Let \(U\) denote a modelled whole and \(P_i\) one of its parts. In ordinary
-set or systems language, one may write \(P_i\subseteq U\), and describe how
-the state of \(P_i\) depends on relations within \(U\). The whole can also
+Let $`U`$ denote a modelled whole and $`P_i`$ one of its parts. In ordinary
+set or systems language, one may write $`P_i\subseteq U`$, and describe how
+the state of $`P_i`$ depends on relations within $`U`$. The whole can also
 have emergent properties not present in any isolated part. This gives a
 limited mathematical analogy for “All is in THE ALL” and “THE ALL is in
 All”:
@@ -230,17 +235,17 @@ systems analogy is a model of containment, relation, and organization.
 The phrase **“hologram head frequency”** is treated here as a proposed
 Laegna concept, not as an established term or a known physical quantity. A
 material analogy for “All” could be a model's global reference or organizing
-state \(H\), with a measured reference frequency \(f_H\) only when the
+state $`H`$, with a measured reference frequency $`f_H`$ only when the
 system actually has a measurable periodic process. A local state could then
-be indexed by scope \(k\) and rank \(r\), and related to that reference by a
-specified map \(T_{k,r}(H)\). The indices may describe octave, order, and
+be indexed by scope $`k`$ and rank $`r`$, and related to that reference by a
+specified map $`T_{k,r}(H)`$. The indices may describe octave, order, and
 hierarchy; their meanings and transformations must be defined by the
 particular model.
 
 If the proposed relation is four-based, one possible testable hypothesis is
-\(f_k=f_H\,4^k\). That is not interchangeable with a four-based *length*
-scale: for a wave travelling at fixed speed \(v\), frequency and wavelength
-are related by \(v=f\lambda\), so increasing one decreases the other. The
+$`f_k=f_H\,4^k`$. That is not interchangeable with a four-based *length*
+scale: for a wave travelling at fixed speed $`v`$, frequency and wavelength
+are related by $`v=f\lambda`$, so increasing one decreases the other. The
 model must say which quantity is scaling and in which direction.
 
 A holographic claim would add a further requirement: define what information
@@ -288,9 +293,10 @@ well-defined mathematical or empirical claims when the system, variables,
 and measurement procedures are named.
 
 **It cannot claim without further evidence** that every structure is
-self-similar; that all octaves share a universal law; that `lim → 0` proves
-the existence of quantum or spiritual realms; that `lim → ∞` proves an
-infinite universe; that “Spirit” is a cognitive agent; or that each part
+self-similar; that all octaves share a universal law; that approaching zero
+through a limit proves the existence of quantum or spiritual realms; that
+scaling without bound proves an infinite universe; that “Spirit” is a
+cognitive agent; or that each part
 literally contains every property of the whole.
 
 The Kybalion's “The All” can inspire a model of a total system and nested
@@ -504,9 +510,11 @@ reprinted here; the full chapter remains available in the
 - [The Kybalion, Chapter XV: Hermetic Axioms](https://en.wikisource.org/wiki/The_Kybalion/Chapter_15)
 - [Local source and page map](./Connectors/research-notes.md)
 - [Laegna/SpiReason topic map](./Connectors/topics.md)
+- [Claims, definitions, and possible tests](./Connectors/claims-and-tests.md)
 - [Laegna/SpiReason comments](./Kybalion%20-%20SpiReason%20Comments.md)
 - [Commentary critics](./Kybalion%20-%20Commentary%20Critics.md)
 - [AI commentaries and test plan](./Kybalion%20-%20AI%20Commentaries.md)
+- [Reader's Guide](./Kybalion%20-%20Reader%20Guide.md)
 - [OpenStax Biology 2e, “The Science of Biology”](https://openstax.org/books/biology-2e/pages/1-1-the-science-of-biology)
 - Einstein, A. (1905), “Does the Inertia of a Body Depend Upon Its Energy-Content?” [DOI](https://doi.org/10.1002/andp.19053231314).
 - [Nobel Prize: Dennis Gabor, facts](https://www.nobelprize.org/prizes/physics/1971/gabor/facts/) — historical description of the holographic method and its use of interference and coherence.

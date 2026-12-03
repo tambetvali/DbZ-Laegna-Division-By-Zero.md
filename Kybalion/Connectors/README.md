@@ -27,10 +27,15 @@ ancient.
   [Classic/](./Classic/README.md). “First mention” means a documented or
   suggested early witness, not necessarily invention, discovery, proof, or
   inspiration.
+- **Proposed physical models** are tracked separately in the
+  [claim register](./claims-and-tests.md) and its [JSON companion](./claims-and-tests.json).
+  Formal mathematical results, physical hypotheses, empirical findings, and
+  engineering validation are different evidence levels.
 
-The correspondence `material ↔ Z`, `mental ↔ X`, and `spiritual ↔ Y` follows the
-order the author supplied. It is a reading aid, not a standardized notation or a
-claim that the book defines Laegna's axes. Likewise, the proposed links between
+The correspondence $`\text{material}\leftrightarrow Z`$,
+$`\text{mental}\leftrightarrow X`$, and $`\text{spiritual}\leftrightarrow Y`$
+follows the order the author supplied. It is a reading aid, not a standardized
+notation or a claim that the book defines Laegna's axes. Likewise, the proposed links between
 realm-scaling and repeated limits toward zero, spiritual integration and mental
 maps, or number/frequency and physical wave-particle behavior are comparisons
 to investigate—not established equivalences.
@@ -41,6 +46,7 @@ The Markdown topic list is the human-facing overview; the adjacent JSON file is
 its structured companion.
 
 - [Topics and Laegna/SpiReason relations](./topics.md) · [JSON](./topics.json)
+- [Claims, definitions, and possible tests](./claims-and-tests.md) · [JSON](./claims-and-tests.json)
 - [Classic first-mention notes](./Classic/README.md)
 - [Research notes and source coverage](./research-notes.md) · [JSON](./research-notes.json)
 - [Initial task and scope](./InitTask.md)
@@ -61,4 +67,5 @@ available for this pass.
 For AI use, preserve the distinction between the 1908 text, the author's
 interpretation, and external evidence. Do not turn a metaphor, correspondence,
 or proposed mathematical model into a factual claim about physics or
-consciousness.
+consciousness. Start with the [Reader's Guide](../Kybalion%20-%20Reader%20Guide.md)
+for audience-specific routes through the collection.
