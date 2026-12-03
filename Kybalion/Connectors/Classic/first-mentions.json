@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "title": "Earlier witnesses and later milestones",
+  "method": {
+    "meaning_of_first": "A dated text, surviving witness, or scientific milestone; not necessarily invention, discovery, proof, or influence.",
+    "scope": "Initial curated set, not an exhaustive history.",
+    "science_status": "Laegna analogies involving topology, approximate scaling, quantum or macrofield spheres, and hologram-frequential dimensions are hypotheses, not established physical findings or validated engineering methods. A mathematical proof does not by itself establish physical applicability."
+  },
+  "entries": [
+    {
+      "id": "as-above-so-below",
+      "subject": "“As above, so below” and the Emerald Tablet",
+      "kybalion_location": "Chapters II and VIII (1908)",
+      "earlier_witness": "The motif is older than The Kybalion and associated with the Hermetic Emerald Tablet, whose surviving textual history passes through medieval Arabic and Latin transmission.",
+      "status": "Earlier tradition; exact wording's first appearance not established here.",
+      "not_established": [
+        "The first appearance of the exact English wording",
+        "Ancient authorship of the Emerald Tablet",
+        "Direct influence on Laegna"
+      ],
+      "sources": [
+        "https://en.wikisource.org/wiki/The_Kybalion/Chapter_2",
+        "https://en.wikisource.org/wiki/The_Kybalion/Chapter_8",
+        "https://en.wikipedia.org/wiki/Emerald_Tablet"
+      ]
+    },
+    {
+      "id": "seven-hermetic-principles",
+      "subject": "The seven principles as a named list",
+      "earliest_primary_source_in_this_connector": "Chapter II of The Kybalion (1908)",
+      "status": "First located publication of this specific seven-item formulation in sources reviewed here.",
+      "not_established": [
+        "That the component ideas were invented in 1908",
+        "That no earlier related formulation exists",
+        "That the book's ancient-Hermetic attribution establishes the list's ancient date"
+      ],
+      "sources": [
+        "https://en.wikisource.org/wiki/The_Kybalion/Chapter_2",
+        "../../AiLysis/kybalionstudyofh00init_djvu.txt"
+      ]
+    },
+    {
+      "id": "karma-and-causation",
+      "subject": "Karma and causation",
+      "earlier_witness": "Karma/action-consequence ideas occur in Indian religious and philosophical traditions long before 1908.",
+      "status": "Earlier traditions; no single first mention identified in this record.",
+      "caveat": "Karma and generic mechanical cause/effect are not interchangeable in every tradition.",
+      "sources": [
+        "https://en.wikisource.org/wiki/The_Kybalion/Chapter_2",
+        "https://www.britannica.com/topic/karma"
+      ]
+    },
+    {
+      "id": "quantum-and-wave-particle",
+      "subject": "Quantum theory and wave-particle ideas",
+      "milestones": [
+        {
+          "year": 1900,
+          "description": "Planck introduced energy quanta in work on black-body radiation."
+        },
+        {
+          "period": "Subsequent decades",
+          "description": "Matter-wave theory and complementarity developed later in quantum physics."
+        }
+      ],
+      "status": "The Kybalion (1908) does not present quantum mechanics or the modern wave-particle framework.",
+      "caveat": "Shared vocabulary such as vibration, frequency, wave, or particle does not establish prediction, discovery, or scientific explanation.",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/1918/planck/facts/",
+        "https://www.nobelprize.org/prizes/physics/1929/broglie/facts/",
+        "https://en.wikisource.org/wiki/The_Kybalion/Chapter_2",
+        "https://en.wikisource.org/wiki/The_Kybalion/Chapter_9"
+      ]
+    },
+    {
+      "id": "three-planes",
+      "subject": "Physical, mental, and spiritual planes",
+      "kybalion_location": "Chapter VIII (1908)",
+      "earlier_witness": "Similar layered accounts occur in older philosophical and esoteric traditions.",
+      "status": "Not treated here as a first occurrence; no single earliest source is identified.",
+      "caveat": "These planes do not establish that the author's later Z/X/Y mapping names measurable physical dimensions.",
+      "sources": [
+        "https://en.wikisource.org/wiki/The_Kybalion/Chapter_8",
+        "https://github.com/tambetvali/ObsidianLaegna31122025/blob/main/Laegna/Sources/Kybalion%201b475bfc115480f987a4d4f65b0fe15b.md"
+      ]
+    },
+    {
+      "id": "kybalion-publication-and-attribution",
+      "subject": "Authorship and first publication of The Kybalion",
+      "first_publication": {
+        "year": 1908,
+        "credited_author": "Three Initiates"
+      },
+      "attribution_note": "Wikisource describes Three Initiates as considered a pseudonym of William Walker Atkinson; this is a commonly accepted attribution, not certainty established by the pseudonym alone.",
+      "not_established": [
+        "That the book was composed in antiquity",
+        "That the dedication to Hermes Trismegistus establishes an ancient date"
+      ],
+      "sources": [
+        "https://en.wikisource.org/wiki/The_Kybalion",
+        "../../README.md"
+      ]
+    }
+  ]
+}

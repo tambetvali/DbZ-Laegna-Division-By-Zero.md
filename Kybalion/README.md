@@ -1,12 +1,19 @@
-This book contains the original interpretation of "as above so below", and first mention of multiple spheres beyond zero and infinity, and how zero-opposition paradox would break it.
+This local edition preserves the 1908 *The Kybalion*, its seven named principles,
+and its explanations. Chapter VIII presents physical, mental, and spiritual
+planes and quotes “as above, so below”; the phrase and related Hermetic ideas
+predate this book, so this repository does not claim that it is their first
+source. Chapters on rhythm, evolution, and “The All” provide historical and
+philosophical material for comparison, not a scientific foundation for physics,
+chemistry, or a proof of a universal civilization cycle.
 
-It contains pendulum (life, cards) and upwards-growth (civilization, evolution) principles, altough the "Hack" by it's authors is not sufficient and 18th century was wrong about martians, their science was permanently debunked until now.
-
-What remains are classix axioms, simple and clear - those have been studied well. Initial "The All" document is real and studied well.
-- This is axiomatic system of classic alchemy, basin for physics, chemistry, and sphere math.
-
-It must be here because otherwise, the classic link is missing:
-- First mention to quantum, to wave-particle duality, to civilization principle etc.
+The book's compact axioms and its explanatory prose are different layers. The
+former can remain valuable as historical philosophy and prompts for inquiry;
+the latter includes claims about the science of its own time that need
+independent evaluation. The 1908 text's OCR contains no reference to Mars or
+Martians; Mars-related claims in later connected materials should not be
+attributed to this book. The articles below and the [Connectors](./Connectors/README.md)
+separate the source text from Laegna/SpiReason interpretations and scientific
+criticism.
 
 ---
 
@@ -38,3 +45,11 @@ Because this work resides in the public domain, no person or entity holds exclus
 The repository's **Creative Commons 4.0** license applies **only** to original additions created by the repository author, such as:
 * Custom Markdown structuring, metadata, or directory organization.
 * Original commentary, annotations, code, or scripts interacting with this text.
+
+## Related commentary
+
+- [Kybalion - SpiReason Comments](./Kybalion%20-%20SpiReason%20Comments.md) — a long-form map of the Laegna/SpiReason connections and sources.
+- [Kybalion - Commentary Critics](./Kybalion%20-%20Commentary%20Critics.md) — criticism of the book's explanatory claims, separate from its quoted axioms.
+- [Kybalion - AI Commentaries](./Kybalion%20-%20AI%20Commentaries.md) — science context and a framework for evidence, antithesis, and testing.
+- [Spheres](./Spheres.md) — a scale-and-octave analogy that distinguishes the book's metaphysics from physical claims.
+- [Connectors](./Connectors/README.md) — Markdown/JSON topic data, first-mention notes, and research trail.

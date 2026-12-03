@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "title": "Research notes",
+  "reviewed_on": "2026-12-03",
+  "task_location": {
+    "requested_but_absent": "Kybalion/AiLysis/Connectors/InitTask.md",
+    "actual_task_file": "Kybalion/Connectors/InitTask.md",
+    "connector_directory": "Kybalion/Connectors/",
+    "finding": "The existing connector is beside InitTask.md; AiLysis contains OCR and metadata. Extend the existing connector rather than create a duplicate tree."
+  },
+  "local_sources": [
+    "../README.md",
+    "../AiLysis/README.md",
+    "../AiLysis/kybalionstudyofh00init_djvu.txt",
+    "../AiLysis/kybalionstudyofh00init_page_numbers.json",
+    "../Kybalion.pdf"
+  ],
+  "chapter_pages": {
+    "II_seven_principles": 25,
+    "VIII_planes": 113,
+    "IX_vibration": 137,
+    "X_polarity": 149,
+    "XI_rhythm": 159,
+    "XII_causation": 171,
+    "XIII_gender": 183,
+    "XIV_mental_gender": 193
+  },
+  "public_sources": [
+    {
+      "uri": "https://laegna.notaku.site/",
+      "finding": "Presents Laegna as a practical mathematical system and SpiReason as reasoning inspired by Laegna, connecting spirituality and reason; notes limits of the introductory framework."
+    },
+    {
+      "uri": "https://spireason.neocities.org/",
+      "finding": "Live navigation hub for SpiReason writing, visualizations, and linked projects; homepage is not a full-site crawl."
+    },
+    {
+      "uri": "https://github.com/tambetvali/ObsidianLaegna31122025",
+      "finding": "Public export contains direct Kybalion notes including planes, vibration, polarity, rhythm, causation, gender, and author interpretations."
+    },
+    {
+      "uri": "https://github.com/tambetvali/LaeGOS-Drivers-LaeAutomate",
+      "finding": "GitHub code search found archived SpiReason articles, simulations, LaeArve materials, and FuzzyLogecs references."
+    },
+    {
+      "uri": "https://github.com/search?q=Kybalion+user%3Atambetvali&type=code",
+      "finding": "Search results may require sign-in and reflect a changing index; used to find representative sources, not certify exhaustiveness."
+    }
+  ],
+  "representative_github_hits": [
+    {
+      "uri": "https://github.com/tambetvali/LaeGOS-Drivers-LaeAutomate/blob/main/WebSites/SpireasonsMainWebsite/The%20Power%20of%20Negative%20Thinking.txt",
+      "finding": "Kybalion and negative/positive cycles."
+    },
+    {
+      "uri": "https://github.com/tambetvali/LaeGOS-Drivers-LaeAutomate/blob/main/WebSites/SpireasonsMainWebsite/Yin%20and%20Yang%20in%20Meditation.txt",
+      "finding": "Kybalion compared with yin-yang and meditation."
+    },
+    {
+      "uri": "https://github.com/tambetvali/LaeGOS-Drivers-LaeAutomate/blob/main/WebSites/SpireasonsMainWebsite/Material%20Alchemy%20and%20Root%20Chakra.txt",
+      "finding": "SpiReason context around material/alchemical themes."
+    },
+    {
+      "uri": "https://github.com/tambetvali/LaeGOS-Drivers-LaeAutomate/blob/main/WebSites/SpireasonsMainWebsite/freqbodyplane.html",
+      "finding": "Frequency/body/plane visual or interactive context returned by the search."
+    },
+    {
+      "uri": "https://github.com/tambetvali/LaeGOS-Drivers-LaeAutomate/blob/main/WebSites/SpireasonsMainWebsite/Playground/OctaveCounter/spirit.html",
+      "finding": "Octave Counter simulation file returned with a Kybalion mention."
+    },
+    {
+      "uri": "https://github.com/tambetvali/LaeGOS-Drivers-LaeAutomate/blob/main/WebSites/SpireasonsMainWebsite/Playground/InferenceCounter/numerodynamics.html",
+      "finding": "Inference Counter simulation file returned with a Kybalion mention."
+    },
+    {
+      "uri": "https://github.com/tambetvali/LaeGOS-Drivers-LaeAutomate/blob/main/DataBase/LaegnaRepositories/FuzzyLogecs-main/FuzzyLogecs-main/README.md",
+      "finding": "Describes a Kybalion-style flow as resonance or analogy."
+    },
+    {
+      "uri": "https://github.com/tambetvali/LaeGOS-Drivers-LaeAutomate/blob/main/WebSites/LaeArve-main/LaeArve-main/History/Laegna/FirstVersions/Preliminary/Tasking/02decimalconversion.md",
+      "finding": "Compares frequential Laegna numbers with two Kybalion principles and distinguishes the comparison from scientific reference."
+    },
+    {
+      "uri": "https://github.com/tambetvali/LaeGOS-Drivers-LaeAutomate/blob/main/WebSites/LaeArve-main/LaeArve-main/Books/DevBooks/index.md",
+      "finding": "LaeArve book catalog reference."
+    },
+    {
+      "uri": "https://github.com/tambetvali/LaeGOS-Drivers-LaeAutomate/blob/main/WebSites/LaeArve-main/LaeArve-main/Books/ConsciousWalk/Unrel/wuwei.md",
+      "finding": "LaeArve thematic comparison."
+    }
+  ],
+  "interpretation_rules": [
+    "LaeKybalion and SpiReason Edition are connector labels, not alternate historical authorship.",
+    "Book principles document what the text says; they do not prove physical laws or ancient authorship of the exact formulation.",
+    "The ordered material-Z, mental-X, spiritual-Y mapping is the author's schema, not standard notation.",
+    "Realm limits, spiritual integration, number/frequency, particle-wave, and civilization/rhythm links remain proposals or analogies unless independently demonstrated.",
+    "A first mention must specify whether it dates wording, idea, formulation, manuscript, or publication; earliest surviving witness is not necessarily origin.",
+    "Preserve the historical text and present modern interpretation separately."
+  ],
+  "limitations": [
+    "No private Notion account was connected.",
+    "The live SpiReason site was not crawled page-by-page.",
+    "All repository branches and applets were not manually reviewed.",
+    "The connector is a sourced baseline, not an exhaustive bibliography."
+  ],
+  "continue_by_updating": [
+    "topics.md",
+    "topics.json",
+    "Classic/first-mentions.md",
+    "Classic/first-mentions.json"
+  ]
+}

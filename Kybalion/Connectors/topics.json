@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "title": "Topics and Laegna/SpiReason relations",
+  "book": {
+    "title": "The Kybalion",
+    "publication_year": 1908,
+    "chapter_page_basis": "Printed page numbers from the book's contents list"
+  },
+  "evidence_labels": {
+    "textual": "Directly stated or named in the 1908 book.",
+    "author_interpretation": "A Laegna/SpiReason author's reading of the book.",
+    "analogy_or_conjecture": "A comparison or proposed model, not a demonstrated equivalence.",
+    "external_context": "Historical or scientific context sourced independently."
+  },
+  "topics": [
+    {
+      "id": "mentalism-and-the-all",
+      "title": "Mentalism and The All",
+      "kybalion_locations": ["Chapter II, p. 25", "Chapters IV and VII"],
+      "textual_claim": "Mentalism is one of the seven principles; the book develops its account of The All.",
+      "laegna_spireason_relation": "The author's notes connect Mind with an all-encompassing or high-level model and distinguish physical, mental, and spiritual descriptions.",
+      "evidence_label": "author_interpretation",
+      "caveat": "This is a metaphysical framework, not an empirical result about a cosmic mind.",
+      "references": [
+        "https://en.wikisource.org/wiki/The_Kybalion/Chapter_2",
+        "https://github.com/tambetvali/ObsidianLaegna31122025/blob/main/Laegna/Sources/Kybalion%20-%20Chapter%204%20and%207%20The%20All%201b375bfc115480b8a1dad00e8792781e.md"
+      ]
+    },
+    {
+      "id": "correspondence",
+      "title": "Correspondence and “as above, so below”",
+      "kybalion_locations": ["Chapter II, p. 25", "Chapter VIII, p. 113"],
+      "textual_claim": "The book names correspondence as a principle and quotes “As above, so below; as below, so above.”",
+      "laegna_spireason_relation": "The author uses the motif to compare scales and local/global structures, including proposed hologram-like or multilevel descriptions.",
+      "evidence_label": "analogy_or_conjecture",
+      "caveat": "The phrase predates the 1908 book in Hermetic tradition; neither the book nor this analogy establishes a universal scientific law.",
+      "references": [
+        "https://en.wikisource.org/wiki/The_Kybalion/Chapter_2",
+        "https://en.wikisource.org/wiki/The_Kybalion/Chapter_8",
+        "Classic/first-mentions.md"
+      ]
+    },
+    {
+      "id": "planes-and-axes",
+      "title": "Three planes and the Z/X/Y correspondence",
+      "kybalion_locations": ["Chapter VIII, p. 113"],
+      "textual_claim": "The chapter describes physical, mental, and spiritual planes.",
+      "laegna_spireason_relation": "The author-supplied ordered reading is material ↔ Z, mental ↔ X, spiritual ↔ Y.",
+      "evidence_label": "author_interpretation",
+      "caveat": "This axis mapping is not book notation, standard terminology, or a measured physical correspondence.",
+      "references": [
+        "https://en.wikisource.org/wiki/The_Kybalion/Chapter_8",
+        "https://github.com/tambetvali/ObsidianLaegna31122025/blob/main/Laegna/Sources/Kybalion%201b475bfc115480f987a4d4f65b0fe15b.md"
+      ]
+    },
+    {
+      "id": "vibration-and-number",
+      "title": "Vibration, frequency, and number",
+      "kybalion_locations": ["Chapter II, p. 25", "Chapter IX, p. 137"],
+      "textual_claim": "Vibration is one of the named principles and has a dedicated chapter.",
+      "laegna_spireason_relation": "The author describes Laegna numbers as dynamic/frequential and connects number, frequency, and physical interpretation.",
+      "evidence_label": "analogy_or_conjecture",
+      "caveat": "This does not show that each number is a physical particle or wavelength, or that the book anticipated modern quantum mechanics.",
+      "references": [
+        "https://en.wikisource.org/wiki/The_Kybalion/Chapter_2",
+        "https://github.com/tambetvali/ObsidianLaegna31122025/blob/main/Laegna/Sources/Kybalion%201b475bfc115480f987a4d4f65b0fe15b.md",
+        "Classic/first-mentions.md"
+      ]
+    },
+    {
+      "id": "polarity-and-rhythm",
+      "title": "Polarity and rhythm",
+      "kybalion_locations": ["Chapter II, p. 25", "Chapter X, p. 149", "Chapter XI, p. 159"],
+      "textual_claim": "Polarity and rhythm are named principles, with dedicated chapters.",
+      "laegna_spireason_relation": "The author compares these with oppositions including R/T and with recurring or pendular patterns in life and social change.",
+      "evidence_label": "author_interpretation",
+      "caveat": "These comparisons do not prove the author's number mapping or a universal civilization model."
+    },
+    {
+      "id": "causation-and-karma",
+      "title": "Cause and effect, causation, and karma",
+      "kybalion_locations": ["Chapter II, p. 25", "Chapter XII, p. 171"],
+      "textual_claim": "Cause and Effect is named as a principle and discussed in a dedicated chapter.",
+      "laegna_spireason_relation": "The author connects karma with goal-oriented reasoning and cause-and-effect terminology with causal reasoning.",
+      "evidence_label": "author_interpretation",
+      "caveat": "Karma and the Kybalion's principle are not interchangeable in every tradition; neither originates in this 1908 book.",
+      "references": [
+        "https://en.wikisource.org/wiki/The_Kybalion/Chapter_2",
+        "https://github.com/tambetvali/ObsidianLaegna31122025/blob/main/Laegna/Sources/Kybalion%201b475bfc115480f987a4d4f65b0fe15b.md",
+        "Classic/first-mentions.md"
+      ]
+    },
+    {
+      "id": "gender-and-symbolic-complements",
+      "title": "Gender and symbolic complements",
+      "kybalion_locations": ["Chapter II, p. 25", "Chapter XIII, p. 183", "Chapter XIV, p. 193"],
+      "textual_claim": "The book includes principles of Gender and Mental Gender and describes them in symbolic, universal terms.",
+      "laegna_spireason_relation": "The author compares the language with yin-yang and Taoist/I Ching symbolism.",
+      "evidence_label": "author_interpretation",
+      "caveat": "Do not conflate this historical metaphysical usage with biological sex or gender identity."
+    },
+    {
+      "id": "evolution-rhythm-and-civilization",
+      "title": "Evolution, rhythm, and civilization",
+      "kybalion_locations": ["Chapters VI–VII", "Chapter XI"],
+      "textual_claim": "The book discusses evolutionary/manifestation cycles and rhythm.",
+      "laegna_spireason_relation": "The author reads upward development together with pendular movement and relates it to civilization and individual life.",
+      "evidence_label": "author_interpretation",
+      "caveat": "This is a reading across the text, not a named principle proved to originate in The Kybalion."
+    },
+    {
+      "id": "limits-and-spiritual-integration",
+      "title": "Limits and spiritual integration",
+      "kybalion_locations": [],
+      "textual_claim": "No direct equivalence with Laegna limits or integration is asserted by the book.",
+      "laegna_spireason_relation": "The author proposes analogies between material realms narrowing toward repeated lim → 0 limits and spiritual scope integrating living perspectives into mental maps.",
+      "evidence_label": "analogy_or_conjecture",
+      "caveat": "These proposals are not mathematical proofs, measured mechanisms, or evidence that spiritual realms are physical domains."
+    }
+  ],
+  "source_inventory": [
+    {
+      "kind": "local_primary_text",
+      "uri": "../Kybalion.pdf"
+    },
+    {
+      "kind": "local_ocr",
+      "uri": "../AiLysis/kybalionstudyofh00init_djvu.txt"
+    },
+    {
+      "kind": "author_source_note",
+      "uri": "https://github.com/tambetvali/ObsidianLaegna31122025/blob/main/Laegna/Sources/Kybalion%201b475bfc115480f987a4d4f65b0fe15b.md"
+    },
+    {
+      "kind": "author_source_note",
+      "uri": "https://github.com/tambetvali/ObsidianLaegna31122025/blob/main/Laegna/Sources/Kybalion%20-%20Chapter%204%20and%207%20The%20All%201b375bfc115480b8a1dad00e8792781e.md"
+    },
+    {
+      "kind": "public_site",
+      "uri": "https://laegna.notaku.site/"
+    },
+    {
+      "kind": "public_site",
+      "uri": "https://spireason.neocities.org/"
+    },
+    {
+      "kind": "repository_search",
+      "uri": "https://github.com/search?q=Kybalion+user%3Atambetvali&type=code"
+    }
+  ]
+}
