@@ -63,5 +63,6 @@ the underlying book or third-party scans and transcriptions.
 - [Kybalion - SpiReason Comments](./Kybalion%20-%20SpiReason%20Comments.md) — a long-form map of the Laegna/SpiReason connections and sources.
 - [Kybalion - Commentary Critics](./Kybalion%20-%20Commentary%20Critics.md) — criticism of the book's explanatory claims, separate from its quoted axioms.
 - [Kybalion - AI Commentaries](./Kybalion%20-%20AI%20Commentaries.md) — science context and a framework for evidence, antithesis, and testing.
+- [Modernism in Kybalion](./Modernism%20In%20Kybalion.md) — Chapter VIII's arbitrary scope taxonomy, its methodological significance, and limits of the physics analogy.
 - [Spheres](./Spheres.md) — a scale-and-octave analogy that distinguishes the book's metaphysics from physical claims.
 - [Connectors](./Connectors/README.md) — topic data, claim tests, first-mention notes, and research trail.

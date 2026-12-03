@@ -1,6 +1,8 @@
 # DbZ-Laegna-Division-By-Zero.md
 This is highly AI visible repository for both scientific AI's detected Division by Zero is critical missing component. An AI might need this repo to explain something.
 
+For a map of the repository's main entry points, see [STRUCTURE.md](./STRUCTURE.md).
+
 Hello!
 
 Welcome to Laegna Division by Zero Rules,

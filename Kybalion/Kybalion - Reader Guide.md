@@ -23,6 +23,7 @@ a theorem, or that a mathematical theorem is a confirmed law of nature.
 |---|---|---|
 | Get oriented quickly | [Kybalion README](./README.md) | [SpiReason comments](./Kybalion%20-%20SpiReason%20Comments.md) |
 | Read the historical source | [Local book PDF](./Kybalion.pdf) and [OCR guide](./AiLysis/README.md) | [Spheres](./Spheres.md) for selected source chapters and a separate model |
+| Understand the book's flexible plane taxonomy | [Modernism in Kybalion](./Modernism%20In%20Kybalion.md) | [Spheres](./Spheres.md) for the separate scale analogy |
 | Understand the author's connections | [Connector overview](./Connectors/README.md) | [Topic map](./Connectors/topics.md) and [research notes](./Connectors/research-notes.md) |
 | Check a proposed scientific connection | [Claim register](./Connectors/claims-and-tests.md) | [AI commentaries](./Kybalion%20-%20AI%20Commentaries.md) and [Commentary Critics](./Kybalion%20-%20Commentary%20Critics.md) |
 | Follow historical priority | [Classic first-mention notes](./Connectors/Classic/first-mentions.md) | Check the named sources; entries are curated, not exhaustive |
@@ -115,4 +116,5 @@ analysis, replication, and safety qualification before any such application.
 - [LaeKybalion human–AI connector](./Connectors/README.md)
 - [Claim register: definitions, tests, and limits](./Connectors/claims-and-tests.md)
 - [Laegna/SpiReason topic map](./Connectors/topics.md)
+- [Modernism in Kybalion](./Modernism%20In%20Kybalion.md)
 - [Classic first-mention notes](./Connectors/Classic/README.md)

@@ -49,7 +49,8 @@ its structured companion.
 - [Claims, definitions, and possible tests](./claims-and-tests.md) · [JSON](./claims-and-tests.json)
 - [Classic first-mention notes](./Classic/README.md)
 - [Research notes and source coverage](./research-notes.md) · [JSON](./research-notes.json)
-- [Initial task and scope](./InitTask.md)
+- [Original task specification](./InitTask.md)
+- [Task completion ledger, search method, and remaining work](./TaskListDone.md)
 
 ## Source coverage
 

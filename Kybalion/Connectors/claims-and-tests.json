@@ -23,6 +23,14 @@
       "next_step": "Name the system, scales, map, invariant, tolerance, measurements, and held-out test; report counterexamples."
     },
     {
+      "id": "scope-count-as-model-choice",
+      "proposal": "The number of descriptive scopes can be chosen for a modeling task.",
+      "status": ["text", "analogy"],
+      "supported": "Chapter VIII calls its plane taxonomy convenient and arbitrary; choosing a model's descriptive resolution is a separate Laegna interpretation.",
+      "not_established": "That the book specifies quantum scopes, that any chosen count is equally useful, or that a scope taxonomy is a measured physical hierarchy.",
+      "next_step": "State the count, membership rule, transitions, intended use, and new information, explanation, prediction, or decision gained; test robustness and physical claims against observations."
+    },
+    {
       "id": "fourfold-reciprocal-octaves",
       "proposal": "Four-based logarithmic levels have reciprocal symmetry.",
       "status": ["mathematical_identity"],
@@ -99,6 +107,7 @@
     "markdown": "claims-and-tests.md",
     "topics": "topics.md",
     "classic_first_mentions": "Classic/first-mentions.md",
+    "modernism_article": "../Modernism In Kybalion.md",
     "reader_guide": "../Kybalion - Reader Guide.md"
   }
 }

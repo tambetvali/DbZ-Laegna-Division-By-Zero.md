@@ -54,6 +54,20 @@
       ]
     },
     {
+      "id": "arbitrary-scope-taxonomy",
+      "title": "Arbitrary planes and scope selection",
+      "kybalion_locations": ["Chapter VIII, p. 113 onward"],
+      "textual_claim": "The chapter calls its three great planes and subdivisions arbitrary or convenient study classifications that shade into one another.",
+      "laegna_spireason_relation": "The article extends this model-conscious framing to choosing a useful number of scopes in a Laegna model.",
+      "evidence_label": "analogy_or_conjecture",
+      "caveat": "The book does not describe quantum scopes or establish a physical scope count; a chosen modeling resolution does not remove empirical constraints.",
+      "references": [
+        "https://en.wikisource.org/wiki/The_Kybalion/Chapter_8",
+        "../Modernism In Kybalion.md",
+        "claims-and-tests.md"
+      ]
+    },
+    {
       "id": "vibration-and-number",
       "title": "Vibration, frequency, and number",
       "kybalion_locations": ["Chapter II, p. 25", "Chapter IX, p. 137"],
