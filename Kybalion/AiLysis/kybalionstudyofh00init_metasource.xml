@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metasource>
+<textid>kybalionstudyofh00init</textid>
+<date>20110610194422</date>
+<userid>whitneyyoung@archive.org</userid>
+<cclquery>@attr 1=12 ABT7901 </cclquery>
+<zquery>local=ABT7901       </zquery>
+<target id="bath1">Brigham Young University Library Catalog</target>
+<resultOffset>1</resultOffset>
+<service>yaz.us.archive.org/biblio.php</service>
+</metasource>
