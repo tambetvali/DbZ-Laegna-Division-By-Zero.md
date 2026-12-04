@@ -1,8 +1,14 @@
 This is very short book or gallery made by Canva from ChatGPT Edition of our Kybalion.
 
+### Editorial Note and Reading Key
+
 <br>
 
+![Editorial Note and Reading Key](Editorial%20Note%20and%20Reading%20Key.png)
+
 ### The SpiReason Edition
+
+<br>
 
 ![The SpiReason Edition](The%20SpiReason%20Edition.png)
 
