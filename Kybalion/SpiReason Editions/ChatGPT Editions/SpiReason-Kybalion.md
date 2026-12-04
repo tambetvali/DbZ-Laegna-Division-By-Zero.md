@@ -77,6 +77,50 @@ historical source text, not endorsed as current scientific laws.
 
 Source: [The Kybalion, Chapter II](https://en.wikisource.org/wiki/The_Kybalion/Chapter_2).
 
+## mod of 5. Physical corresponencies, shallow interpretation of original source text: seven principles
+
+The following are the seven quoted principle statements from Chapter II,
+“Seven Hermetic Principles” (printed p. 25). They are associated with
+structurally corresponding physical laws.
+
+### I. Mentalism
+
+> What exists is physical information.
+
+This is constantly reappearing topic, and never a fatal loser.
+
+### II. Correspondence
+
+> Changing the sign does not change the direction.
+
+Because with more than 2 signed sectors (i.e. + and -), continuous development through them is impossible. Only direct opposition can remain on some ability to be continuous, otherwise it starts to correspond.
+
+### III. Vibration
+
+> Wave duality with a particle.
+
+### IV. Polarity
+
+> Energy and mass, time and space.
+
+These look like opposite ends of the same thing - speed of light in length per time, transforms to same speed in time per length.
+
+### V. Rhythm
+
+> Constant rotation between imaginary and real, every linear number must rotate around solution to moving sign axis and it's difference from linearity.
+
+### VI. Cause and Effect
+
+> “Every Cause has its Effect; every Effect has its Cause; everything happens according to Law; Chance is but a name for Law not recognized; there are many planes of causation, but nothing escapes the Law.”
+
+This is actual axiom of natural and other sciences, as we know it today.
+
+### VII. Gender
+
+> Mass and energy, length and time relate like opposite infinities and produce energetic effect which looks like man and woman; both are complete forces, not negative, but beyond negative and positive, something more provides a polarity - we call such effect a gender.
+
+Source: [The Kybalion, Chapter II](https://en.wikisource.org/wiki/The_Kybalion/Chapter_2).
+
 ## 2. Chapter IV — “The All”
 
 **SOURCE — 1908.** The complete chapter is reproduced from the source block maintained in `Kybalion/Spheres.md`. The local PDF and OCR are retained in the repository for checking the scan and transcription. Original wording is not converted into modern scientific terminology.
