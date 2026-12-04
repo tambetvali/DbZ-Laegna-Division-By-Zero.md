@@ -2,11 +2,24 @@ The following is ChatGPT edition of full-form Kybalion without commentaries, and
 
 # Temporal-flow Aspect of Hermetics, Alchemy and moreover, Kybalion
 
+***This belongs to SpiReason's Collection of Hermetic Alchemy - but this is the material correspondence.***
+
 # I. Mentalism
 
 > What exists is physical information.
 
 This is constantly reappearing topic, and never a fatal loser.
+
+Original theorem stated:
+- Everything has a mental aspect.
+
+We state:
+- Everything, in correspondence to locality and totality, has intersum material aspect.
+  - Science Prime Law.
+
+Reaching a Question, which appears at planck scales and symmetric measurement of any scale in it's flat, platonic focus of neighbourhood-matching, octave-4-growth curvature:
+
+> What exists is physical information.
 
 # II. Correspondence
 
