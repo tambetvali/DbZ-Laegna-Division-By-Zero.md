@@ -55,6 +55,10 @@ Source: [The Kybalion, Chapter II](https://en.wikisource.org/wiki/The_Kybalion/C
 
 # Spatial-structural Aspect of Hermetics, Alchemy and moreover, Kybalion
 
+***This belongs to classic alchemical form, faithfully present and someone who sounded like Augistino Thomas or Augustinus the Hippo, in fat old book of my childhood, had essentially the same text - both wordings seem to belong to classic; but thus just by memory, somehow, and my childhood excitement of magic of old books, I remember that one of my best classics published as well, in beginning of his own fat book - the same text, sentence-by-sentence, altough not word-by-word in complete sense. I initially thought it was Kybalion, but really - Kybalion is very small book and not particularly ancient so last day, suddenly I was convinced I really remember correctly - otherwise, maybe you just live in another realm; I cannot scientifically grant this confirmation - but let's say the list of axioms has as well, popped up in many places in history, and some by connection of cultures appeared historic - just later. I had Viking access to local libraries moreover but somehow I managed to mentally reach old books of magic - for me, magic was the shape of old letters and the sound of language, for children the life is magic anyway so I did not precisely understand "magic", even the theatre with full surreal lights was magic as well. So it was positioned among my magic, important books which help to define the 4 elements, because Aristotle and Vikings and pagan witches, common to Viking cultures, strictly narrowed the strict matter definition of 4 primary elements, in pagan and Viking case: stone, water, air and fire, which would be my personal i, o, a, e in my own four-letter number system.***
+
+***What follows is the content, with AI commentary for further research.***
+
 # 2. Chapter IV — “The All”
 
 **SOURCE — 1908.** The complete chapter is reproduced from the source block maintained in `Kybalion/Spheres.md`. The local PDF and OCR are retained in the repository for checking the scan and transcription. Original wording is not converted into modern scientific terminology.
