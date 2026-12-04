@@ -242,7 +242,7 @@ The full book, and associate with licence terms mentioned in beginning of this m
 
 ---
 
- Kybalion: SpiReason Edition
+# The Kybalion: SpiReason Edition
 
 *A source-preserving, Laegna-informed reading edition*
 
