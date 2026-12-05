@@ -1,0 +1,88 @@
+# SpiReason project: living plan (three books, one task)
+
+Last updated: 5 December 2026. **Rule: every working session touches all three books** (or states why not), and ends by updating this file.
+
+## 0. The three books
+| # | Title | Source | Colour | Status |
+|---|---|---|---|---|
+| 1 | **SpiReason** (First Edition) | Author's PDF collection (`SpiReason.pdf`, 381 pp) | Blue `#1D3B73` | **470 pp, complete structure.** Ch. 1 and 2 fully edited; ch. 3-33 machine-cleaned. Cover, index, glossary (draft), bookmarks done. Licence CC BY-NC-SA 4.0. |
+| 2 | **SpiReason Studies** (working subtitle) | Notion root "Laegna" (64k words, 160 headings, 33 lamp blocks, 20 child pages) | Red `#9E2B25` | **Preview (21 pp):** cover, map of root document, lamp anthology of root page. Child pages not yet read. |
+| 3 | **SpiReason Edition of Kybalion** (alias LaeKybalion) | 1908 text (repo OCR in `Kybalion/AiLysis/`, Gutenberg #14209) + author's notes + connector files | Parchment/lapis `#1F4E5F`, bronze `#8B5E34` | **Beta (93 pp):** cover, licence page (public-domain dedication), all 15 chapters from OCR (OCR residue remains), 7 study pages with 1908 quote, author's material correspondence (lamp), modern explanation, claim-and-test cards, TikZ figures, vignettes from the illustration, appendices (topic map, claims, sources, reading stance by chapter). Four-sentence Mentalism figure done. |
+
+Shared spine: infinity and zero, ponegation (I O A E, U, V), octaves, imperfection, karma. Book 1 = story, Book 2 = theorem, Book 3 = tradition.
+
+## 1. Design system (see `SpiReason_Three_Books_Design_Sampler.pdf`)
+- Fonts: Crimson Text (body), Fira Sans (headings), Latin Modern Math, DejaVu Sans Mono (code).
+- Blocks: **Lamp** (drawn lamp icon, author's central statements only, one colour per book; Notion's lamp callout = the only special Notion block), Definition, Theorem, In standard terms, First mention, Source 1908 (bronze rules, italics), Skeptic's Corner (sepia, Twain-style, Book 3), Open-source block (dark terminal window; technical look, "outside the book"), Evidence tag (text / interpretation / analogy / hypothesis / measured), Summary.
+- Cover: author's illustration `mew_design_*.jpg`; tinted blue (Book 1), red (Book 2), original (Book 3).
+- Credits everywhere: Tambet Väli (author); Claude Sonnet (AI editorial and illustration collaborator); version line only in colophon.
+
+## 2. Cross-book rules
+1. One canonical definition per term, in Book 2; Books 1 and 3 point to it. Use the connector scheme (`topics.json` IDs) for links across books.
+2. Lamp blocks: pulled from Notion verbatim (typography/spelling only), never invented.
+3. Kybalion: every original maxim word for word; keep commentary that still works as an approximate model; omit dated science (ether, radium, elementals, root-races, etc.); respect old language. Open decision: mark omissions with "[...]" (my suggestion) or leave silent.
+4. Social wording: apply the Holy War method (frame as outlook/metaphor, not about groups of people), with a change log per book.
+5. Everything claimed about physics/maths gets an "In standard terms" or evidence tag.
+
+## 3. Backlog (prioritised; do roughly one item per book per session, parallel where compatible)
+**Book 1**
+1. Edit Part I essays by social risk: Power of Negative Thinking (6), Comparison of Buddhism and Christianity (10), Star Children (8), Healthy Conflict (13), then 3-5, 7, 9, 11-12.
+2. Notation chapter + figure of the four logec values (2x2); choose one name list (Negotion/Negation/Position/Posetion).
+3. bizpon cheat sheet -> PDF chapter next to the other cheat sheet (**needs `bizpon.html` upload**; GitHub fetch is blocked).
+4. Typeset math in Parts II-IV; headings for Part IV long text; merge redundant essays (ch. 4/5).
+5. Expand introduction and conclusion; index for ch. 1-2; refresh `.md`/`.epub` (stale).
+6. Logos/images (**needs upload of logo/image folders**).
+**Book 2**
+1. Read 20 child pages (Base Alphabet + second part first); add their lamps to the anthology.
+2. Check total length (target 300-400 pp); if short, add other Laegna sources.
+3. Division-by-zero chapter from `DbZ-Laegna-Division-By-Zero.md` (add projective-line box).
+4. Notation/definitions chapter; typeset maths; rework AI-written sections; social review of "Imperfection of ..." sections.
+**Book 3**
+1. Check chapter IV against scan (`Kybalion.pdf`); OCR residue remains ("Tlie", stray quotes).
+2. Same pipeline for all 15 chapters; collect all axioms (OCR extraction found ~12 of 28; needs better rules).
+3. Laegna readings per principle (from Notion pages `Kybalion`, `Chapter 4 and 7 The All`, repo `topics.json`).
+4. First-mention, science and open-source blocks; one-page history/authorship note.
+5. Licence decision (CC0?).
+
+
+## 3A. Optimised long-term plan (agreed 5 December 2026: quality over speed, intermediate files are not critical)
+
+**Principles**
+1. *One source of truth per book*, kept in the build zip (`book/`, `kyb/`, `previews/`). Each session starts by unzipping it and ends by re-exporting it and updating this file.
+2. *Shared assets across the three books*: one design theme (`common.tex`), one set of block macros, one **topic ID list** (`topics.json`), one **lamp library** (all Notion lamp blocks with their context and chapter counts), one **figure library** (TikZ files), one glossary (canonical entries in Book 2). A fix to an asset is made once and rebuilt in all three books.
+3. *Automate first drafts, spend manual effort only on quality gates.* Pipeline per text: extract -> structure -> typeset (automatic) -> **gates**: (a) text check against the source (diff, not eye), (b) layout check (page images), (c) editorial pass (spelling, clarity, social wording), (d) math/figure pass, (e) cross-link pass (topic IDs, lamps, glossary).
+4. *Do not fetch what can be uploaded.* Notion pages above ~20k tokens return inline and cannot be saved to the sandbox; ask the author to upload the Markdown copies (`SpiReasonStudiesSources/Book1..3_*.md`) and repo zips. GitHub is blocked for automated access.
+5. *Cadence per session*: one deep editorial unit per book (Book 1: one essay by hand; Book 2: one text or part converted and checked; Book 3: one chapter verified against the scan and its study page enriched) plus one shared-infrastructure improvement. Never drop a book; if a book is skipped, say why here.
+6. *No repository folder trees in the books.* Link repos once, in sources.
+
+**Quality gates and definition of done**
+- *Beta*: complete structure, designed, all text present, known defects listed.
+- *1.0*: every chapter passed gates (a)-(e); math typeset; images done; glossary and index; PDF + EPUB + MD; author sign-off on social wording and licence.
+
+**Book 3 specifics (use the new documents)**
+- Adopt the **four voices** of `Consolidated.md` for every principle: Kybalion 1908 / Material correspondence (author) / Laegna reading (paraphrase, labelled) / Modern explanation and mathematics. Never blend voices (Considerations section 1).
+- Keep the **chapter-by-chapter stance** (Considerations section 13-14) as the editorial rule; Appendix D already carries the table.
+- Z/X/Y: two different conventions exist (domains vs phases); always say which one is used (Considerations section 3).
+- Polarity: the author's sentence stays as a quote, followed by the dimensional correction (speed vs inverse speed). Done on the Polarity study page.
+- Still to import from `Consolidated.md`/`Kybalion_correspondence.md`: the math blocks, "one example, three models" (Part V), provenance part, the Akhenaten / Hermes / Kybalion / Jesus comparison (decide with author), Chapter IV and VII notes, Chapter XV axioms.
+- Verify every chapter against the page scan (OCR residue: "Tlie", stray quotes, split words); keep the author-only omissions log (`omitted.json`).
+
+**Book 2 specifics**
+- Needs the three Notion texts as Markdown (Laegna root, Laegna Base Alphabet, Bridging Discrete and Continuous Systems). Root is in the sandbox as `notion_root.md` (64k words, 160 headings, 33 lamps). Base Alphabet: about 10k words, 6 tables, 11 lamp callouts, one child page ("Bridging...", Notion id 1af75bfc...).
+- Convert automatically (headings, tables, callouts -> lamp blocks, lists, code), unique accent per text (colour + emblem), lamp counts under each chapter heading, anthology of lamps at the end with links back, bookmarks for each text.
+- Z/X/Y definitions come from the Base Alphabet (X current coordinates, Z below, Y above) and must be reconciled with Book 3's table.
+
+**Book 1 specifics**: unchanged backlog (section 3), plus link to Books 2 and 3 in the introduction when they are released.
+
+## 4. Open decisions (author)
+Confirm CC0 wording for Book 3 (the repository README speaks of an "abandoned" public-domain dedication) and the Book 2 licence; "[...]" markers (currently omissions are silent, logged for the author only); whether to import the Akhenaten/Hermes comparison; upload `SpiReasonStudiesSources/*.md`; Book 2 subtitle; chakra/imperfection wording preferences; `bizpon.html`; logos/images zip.
+
+## 5. How to resume (technical)
+- `SpiReason_build_sources.zip`: `book/` (Book 1 LaTeX: `main_full.tex`, `preamble.tex`, `chapters/` hand-edited ch. 1-2, `auto/` generated ch. 3-33), `previews/` (`common.tex`, `gen.py`, Books 2-3 previews), `work/` (extraction scripts, `notion_structure.json`, `kyb_clean.py`).
+- Build Book 1: `xelatex main_full.tex` x2, `makeindex main_full.idx`, `xelatex` again. Previews: `python3 gen.py`, then `xelatex` twice per file.
+- Pipeline for Book 1 ch. 3-33: `extract.py` -> `blocks.py` -> `emit.py` (drops invisible off-page duplicate lines; typo list in `emit.py`).
+- Notion: connector available (read pages with `notion-fetch`). GitHub: blocked for automated access; use zips or pasted files.
+- Source status: sandbox files reset between tasks, so always re-export the zip at the end of a session.
+
+## 6. Known issues
+Book 1 ch. 3-33 are not proofread (plain-text math, some lists/tables flat, Part IV paragraph breaks uncertain); Book 3 OCR residue; Book 2 map lamp icons slightly large; GitHub access blocked; `.md`/`.epub` of Book 1 are out of date.
