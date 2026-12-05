@@ -16,7 +16,7 @@ Let's take analog example from Laegna physics:
 - There exists vertical Y, normally R, horizontal X, normally T - and there exists inwards horizon of Y as $H_{ext}$;
   - We can see in lower logarithm space, we go through zero, and we understand how laegna "i" relates to "i" in imaginary part of complex number; the other unit is "r", the real part, but looking the number we know that r is hidden in end of every number. "i" is the imponent factor, and E such as known functions "e", "E", epsilon and all what looks like e, including set theory "is element of" relation of local and global, in base-4 unit 1 and infinity factor 4.
 
-We see in Scrhodeinger's main example as the one I understand as sensory person, it talks about something in the real world:
+We see in Schroedinger's main example as the one I understand as sensory person, it talks about something in the real world:
 - There are d's and deltas, and as d and delta are paired, one is in main equation itself, other is needed for explanation.
 
 We see sub-zero linearized contains more information:
